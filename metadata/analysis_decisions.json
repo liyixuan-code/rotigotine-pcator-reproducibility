@@ -1,0 +1,21 @@
+{
+  "package_version": "FINAL_v1",
+  "selected_conformers": 30,
+  "ACN": {
+    "included": 29,
+    "excluded_conf": "conf_17",
+    "excluded_MOE_ID": 30,
+    "reason": "optimization failure",
+    "rescue": false
+  },
+  "MEOH": {
+    "included": 29,
+    "excluded_conf": "conf_30",
+    "excluded_MOE_ID": 625,
+    "reason": "optimization failure",
+    "rescue": false
+  },
+  "population_temperature_K": 298.15,
+  "population_threshold_tests_performed": false,
+  "ORD_present": false
+}

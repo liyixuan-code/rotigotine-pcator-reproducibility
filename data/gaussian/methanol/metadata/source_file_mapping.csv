@@ -1,0 +1,31 @@
+﻿new_index,target_gjf,target_log,target_heat,MOE_conformer_ID,source_stem,selection_category
+1,conf_1.gjf,conf_1.log,conf_1.heat,1,conf_01,Paired anchor
+2,conf_2.gjf,conf_2.log,conf_2.heat,2,conf_02,Paired anchor
+3,conf_3.gjf,conf_3.log,conf_3.heat,9,conf_07,Paired anchor
+4,conf_4.gjf,conf_4.log,conf_4.heat,10,conf_08,Paired anchor
+5,conf_5.gjf,conf_5.log,conf_5.heat,14,zero30_new_conf_03,Paired anchor
+6,conf_6.gjf,conf_6.log,conf_6.heat,16,pair6_24_conf_06_opt_freq_ECD_ORD,Paired anchor
+7,conf_7.gjf,conf_7.log,conf_7.heat,4,conf_04,Representative
+8,conf_8.gjf,conf_8.log,conf_8.heat,6,conf_06,Representative
+9,conf_9.gjf,conf_9.log,conf_9.heat,12,conf_27,Representative
+10,conf_10.gjf,conf_10.log,conf_10.heat,13,zero30_new_conf_02,Representative
+11,conf_11.gjf,conf_11.log,conf_11.heat,15,conf_09,Representative
+12,conf_12.gjf,conf_12.log,conf_12.heat,17,zero30_new_conf_04,Representative
+13,conf_13.gjf,conf_13.log,conf_13.heat,21,conf_28,Representative
+14,conf_14.gjf,conf_14.log,conf_14.heat,24,conf_11,Representative
+15,conf_15.gjf,conf_15.log,conf_15.heat,25,zero30_new_conf_06,Representative
+16,conf_16.gjf,conf_16.log,conf_16.heat,28,conf_12,Representative
+17,conf_17.gjf,conf_17.log,conf_17.heat,30,pair6_24_conf_17_opt_freq_ECD_ORD,Representative
+18,conf_18.gjf,conf_18.log,conf_18.heat,31,new_conf_02,Representative
+19,conf_19.gjf,conf_19.log,conf_19.heat,34,conf_13,Representative
+20,conf_20.gjf,conf_20.log,conf_20.heat,58,pair6_24_conf_20_opt_freq_ECD_ORD,Representative
+21,conf_21.gjf,conf_21.log,conf_21.heat,84,pair6_24_conf_21_opt_freq_ECD_ORD,Representative
+22,conf_22.gjf,conf_22.log,conf_22.heat,108,pair6_24_conf_22_opt_freq_ECD_ORD,Representative
+23,conf_23.gjf,conf_23.log,conf_23.heat,127,pair6_24_conf_23_opt_freq_ECD_ORD,Representative
+24,conf_24.gjf,conf_24.log,conf_24.heat,139,pair6_24_conf_24_opt_freq_ECD_ORD,Representative
+25,conf_25.gjf,conf_25.log,conf_25.heat,156,pair6_24_conf_25_opt_freq_ECD_ORD,Representative
+26,conf_26.gjf,conf_26.log,conf_26.heat,158,pair6_24_conf_26_opt_freq_ECD_ORD,Representative
+27,conf_27.gjf,conf_27.log,conf_27.heat,200,pair6_24_conf_27_opt_freq_ECD_ORD,Representative
+28,conf_28.gjf,conf_28.log,conf_28.heat,339,pair6_24_conf_28_opt_freq_ECD_ORD,Representative
+29,conf_29.gjf,conf_29.log,conf_29.heat,360,pair6_24_conf_29_opt_freq_ECD_ORD,Representative
+30,conf_30.gjf,conf_30.log,,625,pair6_24_conf_30_opt_freq_ECD_ORD,Representative

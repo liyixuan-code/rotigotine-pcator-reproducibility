@@ -1,0 +1,47 @@
+{
+  "method_name": "6+24 pair-aware PCA-Tor",
+  "runner_role": {
+    "locked": "validate and export the frozen manuscript conformer set",
+    "consensus": "ECD-blind stochastic sensitivity analysis"
+  },
+  "initial_conformer_count": 1758,
+  "prefilter": {
+    "initial_dE_max_kcal_mol": 5.0,
+    "max_clash_count": 0,
+    "candidate_count": 947
+  },
+  "descriptor": {
+    "coordinate_components": ["PCA1", "PCA2", "PCA3", "PCA4", "PCA5", "PCA6", "PCA7", "PCA8", "PCA9"],
+    "torsions": ["T1", "T2", "T3", "T4", "T5", "T6"],
+    "torsion_encoding": ["sin", "cos"],
+    "joint_dimensions": 21,
+    "scaling": "sklearn.preprocessing.StandardScaler"
+  },
+  "anchors": [1, 2, 9, 10, 14, 16],
+  "frozen_representatives": [4, 6, 12, 13, 15, 17, 21, 24, 25, 28, 30, 31, 34, 58, 84, 108, 127, 139, 156, 158, 200, 339, 360, 625],
+  "consensus_parameters": {
+    "K_macro": 16,
+    "seeds": "2026-2075",
+    "seed_count": 50,
+    "n_init": 5,
+    "density_power": 0.5,
+    "energy_scale_kcal_mol": 2.0,
+    "energy_weight": 0.55,
+    "center_weight": 0.45,
+    "diversity_weight": 0.70,
+    "random_jitter": 0.08,
+    "parallel_jobs_example": 4
+  },
+  "independent_validation": {
+    "python": "3.13.5",
+    "platform": "Linux x86_64",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3",
+    "locked_validation": "passed",
+    "consensus_overlap_with_frozen_representatives": "8/24",
+    "consensus_jaccard_similarity": 0.200
+  },
+  "selection_boundary": "ECD-blind"
+}

@@ -1,0 +1,15 @@
+Figure generation and independent validation environment
+========================================================
+Python: 3.13.5
+Operating system: Debian GNU/Linux 13 (trixie), x86_64
+Kernel reported by container: Linux 4.4.0
+Compiler: GCC 14.2.0
+NumPy: 2.3.5
+pandas: 2.2.3
+Matplotlib: 3.10.8
+scikit-learn: 1.8.0
+joblib: 1.5.3
+RDKit: 2025.09.4
+
+Boundary:
+This environment was used for newly generated figures and independent runner validation. It must not be reported as the environment of the historical run that originally froze the 24 representative conformers unless corresponding historical metadata are recovered.

@@ -1,0 +1,3 @@
+solvent,selected_conformers,QC_passed_conformers,excluded_conf,MOE_conformer_ID,exclusion_reason,rescue_performed,population_scope,population_threshold_tests,ORD_available
+Acetonitrile,30,29,conf_17,30,Persistent geometry-optimization failure,No,Normalized over 29 QC-passed conformers,Not performed,No
+Methanol,30,29,conf_30,625,Persistent geometry-optimization failure,No,Normalized over 29 QC-passed conformers,Not performed,No

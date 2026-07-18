@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the associated article and archived release."
+title: "Rotigotine 6+24 PCA-Tor conformer-selection reproducibility package"
+type: software
+authors:
+  - family-names: Li
+    given-names: Yi-Xuan
+  - family-names: Xu
+    given-names: Ji-Wen
+  - family-names: Zhou
+    given-names: Xiao-Li
+  - family-names: Li
+    given-names: Li
+version: 1.0.0
+# Add all remaining article authors and the DOI before public release.
