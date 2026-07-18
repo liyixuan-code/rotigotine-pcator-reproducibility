@@ -1,7 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the associated article and archived release."
+message: "If you use this software or its associated data, please cite the archived release."
 title: "Rotigotine 6+24 PCA-Tor conformer-selection reproducibility package"
 type: software
+
 authors:
   - family-names: Li
     given-names: Yi-Xuan
@@ -11,5 +12,18 @@ authors:
     given-names: Xiao-Li
   - family-names: Li
     given-names: Li
-version: 1.0.0
-# Add all remaining article authors and the DOI before public release.
+
+version: 1.0.1
+date-released: 2026-07-18
+doi: "10.5281/zenodo.21427666"
+repository-code: "https://github.com/liyixuan-code/rotigotine-pcator-reproducibility"
+license: MIT
+url: "https://doi.org/10.5281/zenodo.21427666"
+
+keywords:
+  - conformer selection
+  - PCA-Tor
+  - rotigotine
+  - electronic circular dichroism
+  - TD-DFT
+  - reproducibility

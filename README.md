@@ -1,5 +1,13 @@
 # Rotigotine 6+24 PCA-Tor reproducibility package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21427666.svg)](https://doi.org/10.5281/zenodo.21427666)
+
+## Citation
+
+Please cite the archived release:
+
+Li, Y.-X. et al. *Rotigotine 6+24 PCA-Tor conformer-selection reproducibility package*, version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.21427666
+
 This repository contains the frozen 6+24 conformer-selection mapping, the archived consensus sensitivity implementation, PCA-Tor descriptors and figures, and solvent-specific Gaussian inputs/outputs for acetonitrile and methanol.
 
 ## Analysis scope
